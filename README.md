@@ -1,7 +1,27 @@
-# WaveletGaussian
-
-**WaveletGaussian: Wavelet-domain Diffusion for Sparse-view 3D Gaussian Object Reconstruction** (ICASSP 2026)
-<br>[Project page](https://hungnguyen311299.github.io/projects/waveletgaussian/) | [Paper](https://arxiv.org/abs/2509.19073)
+<p align="center">
+<h1 align="center"><strong>WaveletGaussian: Wavelet-domain Diffusion for Sparse-view 3D Gaussian Object Reconstruction</strong></h1>
+  <p align="center">
+    <a href='https://hungnguyen311299.github.io/' target='_blank'>Hung Nguyen</a>
+    ·
+    <a href='https://blarklee.github.io/' target='_blank'>Runfa Li</a>
+    ·
+    <a href='https://www.linkedin.com/in/le-dinh-an/' target='_blank'>An Le</a>
+    ·
+    <a href='https://jacobsschool.ucsd.edu/people/profile/truong-q-nguyen' target='_blank'>Truong Nguyen</a>
+    <br>
+    Video Processing Lab, University of California San Diego
+    <br>
+    ICASSP 2026
+  </p>
+</p>
+<p align="center">
+  <a href='https://arxiv.org/abs/2509.19073'>
+    <img src='https://img.shields.io/badge/arXiv-2509.19073-A42C25?style=flat&logo=arXiv&logoColor=A42C25'></a>
+  <a href='https://arxiv.org/pdf/2509.19073'>
+    <img src='https://img.shields.io/badge/Paper-PDF-yellow?style=flat&logo=arXiv&logoColor=yellow'></a>
+  <a href='https://hungnguyen311299.github.io/projects/waveletgaussian/'>
+    <img src='https://img.shields.io/badge/Project-Page-green?style=flat&logo=Google%20chrome&logoColor=green'></a>
+</p>
 
 This repo runs both WaveletGaussian and the [GaussianObject](https://github.com/GaussianObject/GaussianObject) baseline.
 
