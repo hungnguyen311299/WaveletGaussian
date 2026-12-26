@@ -1,0 +1,14 @@
+# datasets, model weights and results (anchored to the repo root)
+/data/
+/output/
+/models/*.ckpt
+/models/*.pth
+/models/.cache/
+# python / tooling
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.vscode/
+.claude/
