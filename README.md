@@ -63,7 +63,7 @@ The table uses 4 input views on one RTX 4070 Ti SUPER. Time is per scene, measur
 
 | Method | Mip-NeRF 360 PSNR / SSIM / LPIPS | Time (min) | OmniObject3D PSNR / SSIM / LPIPS | Time (min) |
 |---|---|---|---|---|
-| GaussianObject | 24.81 / 0.934 / 0.050 | 33.8 | 30.75 / 0.975 / 0.021 | 33.4 |
+| GaussianObject | 24.81 / 0.934 / 0.050 | 33.8 | 30.75 / 0.975 / 0.021 | 31.6 |
 | WaveletGaussian | 25.15 / 0.934 / 0.054 | 23.2 | 31.12 / 0.975 / 0.023 | 18.6 |
 
 ## Citation
